@@ -984,47 +984,6 @@
   "precise": 0
  },
  {
-  "id": "binz39",
-  "title": "Desk with photo studio in a shared atelier",
-  "address": "Binzstrasse 39, 8045",
-  "area": "Binz",
-  "price": 310,
-  "basis": "Per desk, incl. photo studio",
-  "cost2": 620,
-  "privcls": "no",
-  "privacy": "Shared atelier with 3 others",
-  "size": "50 m² total",
-  "avail": "Now, permanent (viewings 20 and 27 Nov)",
-  "url": "https://ronorp.net/market/posts/arbeitsplatz-inkl-fotostudio-im-gemeinschaftsatelier",
-  "note": "Furnished desk, sofa, dining table, kitchenette and a 4x8 m photo studio booked by calendar. They want 1 more person, so 2 desks is not confirmed",
-  "found": "2026-11-12",
-  "plz": "8045",
-  "kreis": "Kreis 3 (Wiedikon)",
-  "posted": "2026-11-17",
-  "pp": 310.0,
-  "sqm": null,
-  "psqm": null,
-  "lat": 47.361865,
-  "lon": 8.5123806,
-  "hb_walk": [
-   3.11,
-   41
-  ],
-  "hb_bike": [
-   3.77,
-   16
-  ],
-  "home_walk": [
-   3.93,
-   52
-  ],
-  "home_bike": [
-   4.49,
-   21
-  ],
-  "precise": 1
- },
- {
   "id": "ff_altst124",
   "title": "Closed office, 17 m², Altstetten",
   "address": "Altstetterstrasse 124, 8048",
@@ -1431,47 +1390,6 @@
   "home_bike": [
    4.41,
    21
-  ],
-  "precise": 1
- },
- {
-  "id": "ff_freihof",
-  "title": "Renovated office, last 2 of 8",
-  "address": "Freihofstrasse 14, 8048",
-  "area": "Kreis 9 (Altstetten)",
-  "price": 910,
-  "basis": "Whole office, incl. CHF 120 utilities",
-  "cost2": 910,
-  "privcls": "yes",
-  "privacy": "Own office",
-  "size": "37.6 m²",
-  "avail": "By agreement",
-  "url": "https://flatfox.ch/de/wohnung/freihofstrasse-14-8048-zurich/86497163/",
-  "note": "",
-  "found": "2026-11-19",
-  "plz": "8048",
-  "kreis": "Kreis 9 (Altstetten)",
-  "posted": "2026-10-29",
-  "pp": 455.0,
-  "sqm": 37.6,
-  "psqm": 24.2,
-  "lat": 47.3855473,
-  "lon": 8.500968,
-  "hb_walk": [
-   3.52,
-   47
-  ],
-  "hb_bike": [
-   4.15,
-   16
-  ],
-  "home_walk": [
-   4.89,
-   65
-  ],
-  "home_bike": [
-   6.26,
-   25
   ],
   "precise": 1
  },

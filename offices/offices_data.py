@@ -92,4 +92,4 @@ NOT_TEMP_DROP=set(['konrad', 'technopark', 'zschokke', 'ro_hallwyl', 'rb_canetti
 ROWS=[r for r in ROWS if r[0] not in NOT_TEMP_DROP]
 
 # 2026-11-24: Ron Orp post deleted ('Der Inhalt ist nicht vorhanden', checked twice)
-ROWS=[r for r in ROWS if r[0]!='zbstudio']
+ROWS=[r for r in ROWS if r[0] not in ('zbstudio','binz39')]  # deleted Ron Orp posts
