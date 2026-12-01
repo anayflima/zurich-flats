@@ -8,6 +8,8 @@ dict(id='f86577953',title='1.5-room flat with balcony near the forest',address='
 SKIP=[
 dict(title='Furnished flat, Neunbrunnenstrasse 213 (8046)',price='CHF 1,000',why='Short sublet, 10 Jan – 30 Apr 2027, and you share it with another tenant.',url=FF+'neunbrunnenstrasse-213-8046-zurich/86568318/'),
 ]
+# added 2026-12-01 (Flatfox 86592374)
+ROWS += [dict(id='f86592374',title='1.5-room flat near Oerlikon station',address='Baumackerstrasse 9, 8050',area='Oerlikon',price=980,util='gross rent incl. utilities',type='own',kind='1.5-room flat',rooms='1½',sqm=25,lease='open',leasetxt='Regular lease, no end date mentioned',avail='Now, by agreement',furn=False,url=FF+'baumackerstrasse-9-8050-zurich/86592374/',note='Quiet street close to Oerlikon station, shops and restaurants; ad (in French) says ideal for one person, student or professional. Small kitchenette and bathroom with tub.',lat=47.4080861,lon=8.5459539,precise=1)]
 # Ana 2026-11-22: no temporary listings. Keep this filter LAST.
 NOT_TEMP=True
 ROWS=[r for r in ROWS if r.get('lease')!='temp']

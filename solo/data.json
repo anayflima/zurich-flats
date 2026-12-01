@@ -57,5 +57,64 @@
    37
   ],
   "psqm": 26.0
+ },
+ {
+  "id": "f86592374",
+  "title": "1.5-room flat near Oerlikon station",
+  "address": "Baumackerstrasse 9, 8050",
+  "area": "Oerlikon",
+  "price": 980,
+  "util": "gross rent incl. utilities",
+  "type": "own",
+  "kind": "1.5-room flat",
+  "rooms": "1½",
+  "sqm": 25,
+  "lease": "open",
+  "leasetxt": "Regular lease, no end date mentioned",
+  "avail": "Now, by agreement",
+  "furn": false,
+  "url": "https://flatfox.ch/en/flat/baumackerstrasse-9-8050-zurich/86592374/",
+  "note": "Quiet street close to Oerlikon station, shops and restaurants; ad (in French) says ideal for one person, student or professional. Small kitchenette and bathroom with tub.",
+  "lat": 47.4080861,
+  "lon": 8.5459539,
+  "precise": 1,
+  "found": "2026-12-01",
+  "hb_walk": [
+   3.95,
+   53
+  ],
+  "hb_bike": [
+   5.13,
+   20
+  ],
+  "hb_pt": [
+   null,
+   12
+  ],
+  "mg_walk": [
+   0.52,
+   7
+  ],
+  "mg_bike": [
+   0.59,
+   4
+  ],
+  "mg_pt": [
+   null,
+   6
+  ],
+  "home_walk": [
+   4.73,
+   63
+  ],
+  "home_bike": [
+   5.12,
+   20
+  ],
+  "home_pt": [
+   null,
+   28
+  ],
+  "psqm": 39.2
  }
 ]
