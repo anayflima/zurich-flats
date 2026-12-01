@@ -3143,5 +3143,116 @@
    20
   ],
   "precise": 1
+ },
+ {
+  "id": "ro_minerva",
+  "title": "Bright single office for 1-2 people near Kreuzplatz",
+  "address": "Minervastrasse, 8032",
+  "area": "Kreis 7 (Hottingen)",
+  "price": 630,
+  "basis": "Whole room",
+  "cost2": 630,
+  "privcls": "yes",
+  "privacy": "Own room in an office share (4 parties: tech, AI, strategy)",
+  "size": "12 m²",
+  "avail": "From 1 Mar 2027 or earlier by agreement, permanent",
+  "url": "https://ronorp.net/market/posts/einzelburo-in-zurich-fur-unternehmerinnen-mit-weitblick-2",
+  "note": "High ceiling, double window, parquet; shared coffee kitchen and entrance; viewings 3 Dec 16:00 and 10 Dec 13:00; they want established 1-2 person businesses, AI/tech welcome",
+  "found": "2026-12-01",
+  "plz": "8032",
+  "kreis": "Kreis 7 (Hottingen)",
+  "posted": "2026-11-30",
+  "pp": 315.0,
+  "sqm": 12,
+  "psqm": 52.5,
+  "lat": 47.3663317,
+  "lon": 8.5557358,
+  "hb_walk": [
+   2.11,
+   28
+  ],
+  "hb_bike": [
+   2.09,
+   12
+  ],
+  "home_walk": [
+   0.66,
+   9
+  ],
+  "home_bike": [
+   0.69,
+   3
+  ],
+  "precise": 0
+ },
+ {
+  "id": "ro_unwider",
+  "title": "Desk in the Unwiderstehlich creative office",
+  "address": "Altstetten (street not given)",
+  "area": "Altstetten",
+  "price": 400,
+  "basis": "Per desk (one desk free)",
+  "cost2": null,
+  "privcls": "no",
+  "privacy": "Shared coworking room (marketing, design, audio, music)",
+  "size": "—",
+  "avail": "Now",
+  "url": "https://ronorp.net/market/posts/arbeitsplatz-im-unwiderstehlich-kreativraum",
+  "note": "Separate common room with kitchen and coffee machine; weekly cleaning; contract term not stated",
+  "found": "2026-12-01",
+  "plz": "",
+  "kreis": "Other",
+  "posted": "2026-11-30",
+  "pp": null,
+  "sqm": null,
+  "psqm": null,
+  "lat": null,
+  "lon": null,
+  "hb_walk": null,
+  "hb_bike": null,
+  "home_walk": null,
+  "home_bike": null,
+  "precise": 0
+ },
+ {
+  "id": "ro_fluela10",
+  "title": "Atelier place with studio area in a photographers atelier",
+  "address": "Flüelastrasse 10, 8048",
+  "area": "Altstetten",
+  "price": 587,
+  "basis": "Per place, excl. utilities and deposit",
+  "cost2": null,
+  "privcls": "no",
+  "privacy": "Shared 110 m² atelier with 3 photographers",
+  "size": "110 m² total",
+  "avail": "From 1 Jan 2027",
+  "url": "https://ronorp.net/market/posts/arbeitsplatz-mit-studioflache",
+  "note": "Own workplace incl. studio use and storage; shared kitchen, printer, fibre internet, ping-pong table; contract term not stated",
+  "found": "2026-12-01",
+  "plz": "8048",
+  "kreis": "Kreis 9 (Altstetten)",
+  "posted": "2026-11-30",
+  "pp": null,
+  "sqm": null,
+  "psqm": null,
+  "lat": 47.3836488,
+  "lon": 8.4965985,
+  "hb_walk": [
+   3.96,
+   53
+  ],
+  "hb_bike": [
+   4.67,
+   19
+  ],
+  "home_walk": [
+   5.12,
+   68
+  ],
+  "home_bike": [
+   6.77,
+   28
+  ],
+  "precise": 1
  }
 ]
