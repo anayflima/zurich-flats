@@ -1517,47 +1517,6 @@
   "precise": 1
  },
  {
-  "id": "ro_fridau",
-  "title": "Quiet 17.5 m² office for 1 to 2 people",
-  "address": "Fridaustrasse 11, 8003",
-  "area": "Kreis 3 (Wiedikon)",
-  "price": 790,
-  "basis": "Whole room",
-  "cost2": 790,
-  "privcls": "yes",
-  "privacy": "Own room",
-  "size": "17.5 m²",
-  "avail": "—",
-  "url": "https://ronorp.net/market/posts/ruhiges-175-m2-buro-fur-1-2-personen-bei-der-fritschiwiese",
-  "note": "Near Fritschiwiese",
-  "found": "2026-11-19",
-  "plz": "8003",
-  "kreis": "Kreis 3 (Wiedikon)",
-  "posted": "2026-10-01",
-  "pp": 395.0,
-  "sqm": 17.5,
-  "psqm": 45.1,
-  "lat": 47.3761292,
-  "lon": 8.5120444,
-  "hb_walk": [
-   2.53,
-   33
-  ],
-  "hb_bike": [
-   3.02,
-   14
-  ],
-  "home_walk": [
-   3.69,
-   49
-  ],
-  "home_bike": [
-   4.5,
-   21
-  ],
-  "precise": 0
- },
- {
   "id": "ro_grub37",
   "title": "Small office: 2 furnished desks side by side",
   "address": "Grubenstrasse 37, 8045",
@@ -3254,5 +3213,46 @@
    28
   ],
   "precise": 1
+ },
+ {
+  "id": "ro_topo",
+  "title": "Two desks in a creative architecture and design atelier",
+  "address": "Binz, 8045 (street not given)",
+  "area": "Binz",
+  "price": 280,
+  "basis": "Per desk, all included (chair and screen)",
+  "cost2": 560,
+  "privcls": "no",
+  "privacy": "Shared atelier with 4 people from 3 companies (architecture, engineering, design tech)",
+  "size": "6 desks on two levels",
+  "avail": "Now, permanent (viewings 5 and 11 Dec 10:00)",
+  "url": "https://ronorp.net/market/posts/zwei-arbeitsplatze-in-kreativem-atelier-in-zurich-zu-vergeben-280-pro-arbeitsplatz-alles-inklusive",
+  "note": "Room for 1-2 more people; double-height room, small kitchen, gallery with sofa, shared WC in the building; 5 min walk from Binz stop",
+  "found": "2026-12-02",
+  "plz": "8045",
+  "kreis": "Kreis 3 (Wiedikon)",
+  "posted": "2026-12-01",
+  "pp": 280.0,
+  "sqm": null,
+  "psqm": null,
+  "lat": 47.3621871,
+  "lon": 8.5144345,
+  "hb_walk": [
+   2.92,
+   39
+  ],
+  "hb_bike": [
+   3.62,
+   15
+  ],
+  "home_walk": [
+   3.75,
+   50
+  ],
+  "home_bike": [
+   4.34,
+   20
+  ],
+  "precise": 0
  }
 ]
