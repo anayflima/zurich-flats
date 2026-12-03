@@ -104,3 +104,10 @@ ROWS=[r for r in ROWS if r[0] not in ('zbstudio','binz39')]  # deleted Ron Orp p
 
 # 2026-12-02: Ron Orp post deleted ('Der Inhalt ist nicht vorhanden')
 ROWS=[r for r in ROWS if r[0]!='ro_fridau']
+
+# 2026-12-03: verified price changes and replacement link
+PATCH_20261203 = {
+'ro_glasmaler': {4: 499, 5: 'Per desk, incl. utilities', 6: 998, 8: 'Shared office with a two-person film studio', 10: 'Available now; end date not stated', 11: 'https://flatfox.ch/en/flat/glasmalergasse-5-8004-zurich/86602493/', 12: 'Four furnished desks. Kitchen, bathroom and reservable meeting room; power, internet and cleaning included. Former Ron Orp ad is unavailable.'},
+'ro_merkur70': {4: 450, 5: 'Advertised for a double desk; confirm total for two', 6: None, 10: 'Permanent; ask for next viewing'},
+}
+ROWS = [tuple(PATCH_20261203.get(r[0], {}).get(i, v) for i, v in enumerate(r)) for r in ROWS]
