@@ -111,3 +111,9 @@ PATCH_20261203 = {
 'ro_merkur70': {4: 450, 5: 'Advertised for a double desk; confirm total for two', 6: None, 10: 'Permanent; ask for next viewing'},
 }
 ROWS = [tuple(PATCH_20261203.get(r[0], {}).get(i, v) for i, v in enumerate(r)) for r in ROWS]
+
+# 2026-12-05: same advertiser and atelier, reposted with a street number.
+PATCH_20261205 = {
+'ro_buck245': {2: 'Buckhauserstrasse 30, 8048', 10: 'Available now; permanent', 11: 'https://ronorp.net/market/posts/atelierplatz-charmant-aussicht-und-viel-sonne-1', 12: 'Shared 110 m² atelier; multiple desks advertised. Confirm two are still available together. Commutes are estimates for the street.'},
+}
+ROWS = [tuple(PATCH_20261205.get(r[0], {}).get(i, v) for i, v in enumerate(r)) for r in ROWS]
