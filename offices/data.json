@@ -3254,5 +3254,46 @@
    20
   ],
   "precise": 0
+ },
+ {
+  "id": "ro_landenberg2",
+  "title": "Enclosed 10.5 m² office in Wipkingen",
+  "address": "Landenbergstrasse 2, 8037",
+  "area": "Kreis 10 (Wipkingen)",
+  "price": 500,
+  "basis": "Whole room, utilities included; confirm use by two",
+  "cost2": null,
+  "privcls": "yes",
+  "privacy": "Own room",
+  "size": "10.5 m²",
+  "avail": "From January 2027; permanent",
+  "url": "https://ronorp.net/market/posts/buroraum-in-wipkingen",
+  "note": "Internet and electricity included; shared kitchenette and WC. Optional furniture and access to meeting table and printer. Ad does not confirm whether two people may use it.",
+  "found": "2026-12-08",
+  "plz": "8037",
+  "kreis": "Kreis 10 (Wipkingen)",
+  "posted": "2026-12-07",
+  "pp": null,
+  "sqm": 10.5,
+  "psqm": null,
+  "lat": 47.3917718,
+  "lon": 8.52765,
+  "hb_walk": [
+   2.14,
+   28
+  ],
+  "hb_bike": [
+   2.32,
+   11
+  ],
+  "home_walk": [
+   3.54,
+   47
+  ],
+  "home_bike": [
+   3.66,
+   17
+  ],
+  "precise": 1
  }
 ]

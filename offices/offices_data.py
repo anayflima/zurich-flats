@@ -117,3 +117,6 @@ PATCH_20261205 = {
 'ro_buck245': {2: 'Buckhauserstrasse 30, 8048', 10: 'Available now; permanent', 11: 'https://ronorp.net/market/posts/atelierplatz-charmant-aussicht-und-viel-sonne-1', 12: 'Shared 110 m² atelier; multiple desks advertised. Confirm two are still available together. Commutes are estimates for the street.'},
 }
 ROWS = [tuple(PATCH_20261205.get(r[0], {}).get(i, v) for i, v in enumerate(r)) for r in ROWS]
+
+# 2026-12-08: verified permanent enclosed Wipkingen office.
+ROWS += [('ro_landenberg2', 'Enclosed 10.5 m² office in Wipkingen', 'Landenbergstrasse 2, 8037', 'Kreis 10 (Wipkingen)', 500, 'Whole room, utilities included; confirm use by two', None, 'yes', 'Own room', '10.5 m²', 'From January 2027; permanent', 'https://ronorp.net/market/posts/buroraum-in-wipkingen', 'Internet and electricity included; shared kitchenette and WC. Optional furniture and access to meeting table and printer. Ad does not confirm whether two people may use it.', '2026-12-08')]
